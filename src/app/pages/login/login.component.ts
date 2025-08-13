@@ -7,6 +7,11 @@ import { FormGroup, FormControl, Validators } from '@angular/forms';
 import { LoginService } from '../../services/login.service';
 import { ToastrService } from 'ngx-toastr';
 
+interface LoginForm {
+  email: FormControl;
+  password: FormControl;
+}
+
 @Component({
   selector: 'app-login',
   standalone: true,
@@ -22,7 +27,7 @@ import { ToastrService } from 'ngx-toastr';
   styleUrl: './login.component.scss',
 })
 export class LoginComponent {
-  loginForm!: FormGroup;
+  loginForm!: FormGroup<LoginForm>;
   constructor(
     private router: Router,
     private loginService: LoginService,
