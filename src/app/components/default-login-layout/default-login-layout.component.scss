@@ -54,14 +54,14 @@ main {
         justify-content: center;
         gap: 20px;
         font-size: 14px;
-        color: $background-color;
+        color: $secondary-text-color;
         font-weight: 400;
         text-transform: uppercase;
 
         div {
           flex-grow: 1;
           height: 2px;
-          background-color: $background-color;
+          background-color: $secondary-text-color;
         }
       }
 
