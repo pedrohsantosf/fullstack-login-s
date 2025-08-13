@@ -1,8 +1,10 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 import { DefaultLoginLayoutComponent } from '../../components/default-login-layout/default-login-layout.component';
 import { ReactiveFormsModule } from '@angular/forms';
 import { PrimaryInputComponent } from '../../components/primary-input/primary-input.component';
 import { FormGroup, FormControl, Validators } from '@angular/forms';
+import { LoginService } from '../../services/login.service';
 
 @Component({
   selector: 'app-login',
@@ -12,12 +14,18 @@ import { FormGroup, FormControl, Validators } from '@angular/forms';
     ReactiveFormsModule,
     PrimaryInputComponent,
   ],
+  providers: [
+    LoginService
+  ],
   templateUrl: './login.component.html',
   styleUrl: './login.component.scss',
 })
 export class LoginComponent {
   loginForm!: FormGroup;
-  constructor() {
+  constructor(
+    private router: Router,
+    private loginService: LoginService
+  ) {
     this.loginForm = new FormGroup({
       email: new FormControl('', [Validators.required, Validators.email]),
       password: new FormControl('', [
@@ -25,5 +33,16 @@ export class LoginComponent {
         Validators.minLength(8),
       ]),
     });
+  }
+
+  submit() {
+    this.loginService.login(this.loginForm.value.email, this.loginForm.value.password).subscribe({
+      next: () => console.log("sucesso"),
+      error: () => console.error("error")
+    });
+  }
+
+  navigate() {
+    this.router.navigate(["signup"]);
   }
 }
