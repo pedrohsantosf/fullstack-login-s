@@ -4,6 +4,7 @@
   secondaryBtnText="Criar nova conta"
   (submit)="submit()"
   (navigate)="navigate()"
+  [disablePrimaryBtn]="loginForm.invalid"
   >
   <form [formGroup]="loginForm">
     <app-primary-input
