@@ -1,0 +1,47 @@
+<app-default-login-layout
+  title="Crie sua conta e comece agora"
+  primaryBtnText="Criar conta"
+  secondaryBtnText="Logar"
+  (submit)="submit()"
+  (navigate)="navigate()"
+  [disablePrimaryBtn]="signupForm.invalid"
+  >
+  <form [formGroup]="signupForm">
+    <app-primary-input
+      formControlName="name"
+      inputName="name"
+      label="Nome"
+      placeHolder="John Doe"
+      type="text"
+    >
+     <img src="../../../assets/svg/email-icon.svg" />
+    </app-primary-input>
+    <app-primary-input
+      formControlName="email"
+      inputName="email"
+      label="E-mail"
+      placeHolder="johndoe@gmail.com"
+      type="email"
+    >
+      <img src="../../../assets/svg/email-icon.svg" />
+    </app-primary-input>
+    <app-primary-input
+      formControlName="password"
+      inputName="password"
+      label="Senha"
+      placeHolder="**********"
+      type="password"
+    >
+      <img src="../../../assets/svg/password-icon.svg" />
+    </app-primary-input>
+    <app-primary-input
+      formControlName="passwordConfirm"
+      inputName="passwordConfirm"
+      label="Confirme sua Senha"
+      placeHolder="**********"
+      type="password"
+    >
+      <img src="../../../assets/svg/password-icon.svg" />
+    </app-primary-input>
+  </form>
+</app-default-login-layout>
