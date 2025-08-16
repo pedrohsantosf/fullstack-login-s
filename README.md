@@ -1,7 +1,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/pedrohsantosf/fullstack-login-project">
+  <a href="https://github.com/pedrohsantosf/fullstack-login-s">
     <img src="login-page/src/assets/svg/logo.svg" alt="Logo" width="80" height="80">
   </a>
 
@@ -96,8 +96,8 @@ Para executar este projeto localmente, você precisa ter instalado:
 
 1. Clone o repositório
    ```sh
-   git clone https://github.com/pedrohsantosf/fullstack-login-project.git
-   cd fullstack-login-project
+   git clone https://github.com/pedrohsantosf/fullstack-login-s.git
+   cd fullstack-login-s
    ```
 
 2. **🎯 Executar o Backend (Principal)**
@@ -180,7 +180,7 @@ Durante o desenvolvimento deste projeto, foram explorados os seguintes conceitos
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/pedrohsantosf)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrohsantosf)
 
-🔗 **Link do Projeto:** [https://github.com/pedrohsantosf/fullstack-login-project](https://github.com/pedrohsantosf/fullstack-login-project)
+🔗 **Link do Projeto:** [https://github.com/pedrohsantosf/fullstack-login-s](https://github.com/pedrohsantosf/fullstack-login-s)
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
