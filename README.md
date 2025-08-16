@@ -33,6 +33,7 @@
     </li>
     <li><a href="#funcionalidades">Funcionalidades</a></li>
     <li><a href="#aprendizados">Aprendizados</a></li>
+    <li><a href="#fontes">Fontes</a></li>    
     <li><a href="#contato">Contato</a></li>
   </ol>
 </details>
@@ -174,11 +175,20 @@ Durante o desenvolvimento deste projeto, foram explorados os seguintes conceitos
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
+<!-- SOURCES -->
+## Fontes
+
+🔗 **[PROJETO FULLSTACK COM LOGIN USANDO SPRING SECURITY + JWT | BACKEND - Fernanda Kipper | Dev](https://www.youtube.com/watch?v=tJCyNV1G0P4)**
+
+🔗 **[PROJETO FULLSTACK APP DE LOGIN ANGULAR 17 + JAVA SPRING | FRONTEND - Fernanda Kipper | Dev](https://www.youtube.com/watch?v=6qbuuPM_de4&t=10s)**
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 <!-- CONTACT -->
 ## Contato
 
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/pedrohsantosf)
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrohsantosf)
+🔗 **GitHub:** [Pedro Santos](https://github.com/pedrohsantosf)
+💼 **LinkedIn:** [Pedro Santos](https://linkedin.com/in/pedrohsantosf)
 
 🔗 **Link do Projeto:** [https://github.com/pedrohsantosf/fullstack-login-s](https://github.com/pedrohsantosf/fullstack-login-s)
 
