@@ -1,10 +1,10 @@
-package com.example.login_auth_api.controllers;
-import com.example.login_auth_api.domain.user.User;
-import com.example.login_auth_api.dto.LoginRequestDTO;
-import com.example.login_auth_api.dto.RegisterRequestDTO;
-import com.example.login_auth_api.dto.ResponseDTO;
-import com.example.login_auth_api.infra.security.TokenService;
-import com.example.login_auth_api.repositories.UserRepository;
+package dev.santos.login_auth_api.controllers;
+import dev.santos.login_auth_api.domain.user.User;
+import dev.santos.login_auth_api.dto.LoginRequestDTO;
+import dev.santos.login_auth_api.dto.RegisterRequestDTO;
+import dev.santos.login_auth_api.dto.ResponseDTO;
+import dev.santos.login_auth_api.infra.security.TokenService;
+import dev.santos.login_auth_api.repositories.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;

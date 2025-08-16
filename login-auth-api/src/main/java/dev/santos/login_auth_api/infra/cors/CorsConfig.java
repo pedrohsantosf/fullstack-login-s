@@ -1,4 +1,4 @@
-package com.example.login_auth_api.infra.cors;
+package dev.santos.login_auth_api.infra.cors;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;

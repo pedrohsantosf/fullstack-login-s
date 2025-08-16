@@ -1,10 +1,10 @@
-package com.example.login_auth_api.infra.security;
+package dev.santos.login_auth_api.infra.security;
 
 import com.auth0.jwt.JWT;
 import com.auth0.jwt.algorithms.Algorithm;
 import com.auth0.jwt.exceptions.JWTCreationException;
 import com.auth0.jwt.exceptions.JWTVerificationException;
-import com.example.login_auth_api.domain.user.User;
+import dev.santos.login_auth_api.domain.user.User;
 import org.springframework.stereotype.Service;
 import org.springframework.beans.factory.annotation.Value;
 import java.time.Instant;
